@@ -70,15 +70,10 @@ Tangkapan layar pengaturan kedua VM ada di [`screenshots/konfigurasi_vm/`](scree
 |---|---|---|
 | Oracle VirtualBox | 7.2.16 | https://www.virtualbox.org/wiki/Downloads |
 | Ubuntu Desktop | 26.04.1 LTS (amd64) | https://ubuntu.com/download/desktop · arsip ISO: https://releases.ubuntu.com/26.04/ |
-| Windows 11 | 24H2 Home, build 10.0.26100 | https://www.microsoft.com/software-download/windows11 |
+| Windows 11 | 24H2 Home, build 10.0.26100 | https://archive.org/details/windows-11-24h2-iso_202501 |
 | Geekbench | 7.1.0 (AVX2) | https://www.geekbench.com/download/ |
 | Novabench | 6.2.2 | https://novabench.com/ |
 
-Catatan:
-
-- **Windows 11:** halaman unduhan Microsoft hanya menyediakan rilis terbaru (saat README ini ditulis: versi 26H2). Hasil pengujian ulang dengan versi tersebut bisa berbeda dari 24H2. Selain itu, Windows memerlukan lisensi yang sah.
-- **Geekbench dan Novabench** gratis untuk penggunaan pribadi. Pastikan versi yang dipakai sama, karena skor antarversi utama (misalnya Geekbench 6 dan 7) tidak dapat dibandingkan.
-- File ISO dan disk virtual (`.vdi`) **tidak** disertakan di repositori ini, karena ukurannya besar dan ISO Windows tidak boleh disebarkan ulang.
 
 ## Prosedur Pengujian
 
