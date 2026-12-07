@@ -1,0 +1,6 @@
+metrik,ubuntu_rata,ubuntu_sb,ubuntu_cv_persen,windows_rata,windows_sb,windows_cv_persen,selisih_persen,unggul
+Geekbench - CPU Single-Core,1403.0,260.2,18.5,1847.3,145.9,7.9,-24.1,Windows
+Geekbench - CPU Multi-Core,4145.7,1127.2,27.2,4444.0,206.9,4.7,-6.7,Windows
+Novabench - CPU,464.0,13.2,2.9,429.7,5.5,1.3,8.0,Ubuntu
+Novabench - RAM,292.7,4.7,1.6,201.3,10.4,5.2,45.4,Ubuntu
+Novabench - Disk,110.0,21.6,19.7,68.3,4.0,5.9,61.0,Ubuntu

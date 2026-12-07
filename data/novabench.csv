@@ -1,0 +1,7 @@
+sistem_operasi,percobaan,tanggal,cpu,ram,disk,ram_transfer_mbps,ram_latensi_ns,disk_baca_mbps,disk_tulis_mbps,tautan_hasil
+Ubuntu 26.04,1,2026-12-02,449,289,134,22806,48,917,888,https://novabench.com/result/60d753df-2adf-4f3a-93d3-3b91ec6000ff
+Ubuntu 26.04,2,2026-12-02,474,298,92,24050,68,532,536,https://novabench.com/result/83a848f5-aa10-4b6a-b539-50ed5c8bfaae
+Ubuntu 26.04,3,2026-12-02,469,291,104,23026,39,610,657,https://novabench.com/result/aa0a64b6-f6c9-495e-a4bb-64397b4f072b
+Windows 11 24H2,1,2026-11-23,436,213,72,11116,34,324,433,https://novabench.com/result/2e0368af-732c-442b-b9c0-fb84b3442cd6
+Windows 11 24H2,2,2026-11-23,427,198,64,8936,46,221,423,https://novabench.com/result/ffbc78fb-6ef2-497b-9e67-288f2b9c1d65
+Windows 11 24H2,3,2026-11-23,426,193,69,8232,51,270,452,https://novabench.com/result/ddb97979-1395-4f4f-a6b8-5293042bbbeb

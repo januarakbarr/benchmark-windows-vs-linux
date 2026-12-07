@@ -1,0 +1,7 @@
+sistem_operasi,percobaan,tanggal,single_core,multi_core,tautan_hasil
+Ubuntu 26.04,1,2026-11-18,1185,2849,https://browser.geekbench.com/v7/cpu/908396
+Ubuntu 26.04,2,2026-11-18,1333,4892,https://browser.geekbench.com/v7/cpu/908555
+Ubuntu 26.04,3,2026-11-18,1691,4696,https://browser.geekbench.com/v7/cpu/908586
+Windows 11 24H2,1,2026-11-15,1680,4669,https://browser.geekbench.com/v7/cpu/887120
+Windows 11 24H2,2,2026-11-15,1948,4262,https://browser.geekbench.com/v7/cpu/887332
+Windows 11 24H2,3,2026-11-15,1914,4401,https://browser.geekbench.com/v7/cpu/887402
