@@ -89,7 +89,6 @@ Sebelum pengujian, kedua sistem operasi dipasang dalam keadaan bersih, diperbaru
 
 Pada Novabench, hanya **CPU Tests, Memory Tests, dan Storage Tests** yang dijalankan. GPU Tests dan NPU Tests tidak dipilih.
 
-**Hasil yang tidak dipakai:** riwayat Novabench di Ubuntu juga memuat hasil dengan skor total 1048, 907, dan 1050 (18 November 2026) serta 950 (2 Desember 2026). Hasil tersebut merupakan percobaan awal dengan pengaturan yang berbeda dari pengujian di Windows, sehingga tidak dipakai dalam pengolahan data. Data yang dipakai adalah tiga hasil berskor total 872, 864, dan 864. Skor total Novabench sama dengan jumlah skor CPU, RAM, dan disk.
 
 <img src="grafik/diagram_alir_prosedur.png" alt="Diagram alir prosedur pengujian" width="420">
 
