@@ -134,7 +134,6 @@ benchmark-windows-vs-linux/
 
 ## Mengolah Ulang Data
 
-Skrip hanya memakai pustaka bawaan Python 3, jadi tidak perlu instalasi tambahan:
 
 ```bash
 python scripts/olah_data.py
@@ -149,9 +148,9 @@ Skrip membaca `data/geekbench.csv` dan `data/novabench.csv`, lalu menghitung:
 
 Hasilnya ditampilkan di terminal dan disimpan ke `data/olahan.csv`. Angkanya sama dengan Tabel 5.3 dan 5.4 pada laporan.
 
-## Tautan Hasil Asli
+## Link Hasil Pengujian
 
-Setiap hasil pengujian diunggah ke basis data resmi masing-masing alat uji dan dapat diverifikasi:
+Setiap hasil pengujian diunggah ke database resmi masing-masing alat uji dan dapat diverifikasi:
 
 | Alat Uji | Ubuntu 26.04 | Windows 11 24H2 |
 |---|---|---|
